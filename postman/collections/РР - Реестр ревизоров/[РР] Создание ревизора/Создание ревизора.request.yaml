@@ -1,0 +1,58 @@
+$kind: grpc-request
+url: rr-aggregate.dev.ecp
+methodPath: ru.gov.pfr.ecp.rr.revizor.inspector.InspectorAggregateService.Create
+methodDescriptor: CsMKCi1ydV9nb3ZfcGZyX2VjcF9ycl9yZXZpem9yX2luc3BlY3Rvcl9kdG8ucHJvdG8SJ3J1Lmdvdi5wZnIuZWNwLnJyLnJldml6b3IuaW5zcGVjdG9yLmR0byJRCiRDcmVhdGVJbnNwZWN0b3JBZ2dyZWdhdGVSZXF1ZXN0UHJvdG8SKQoNaW5zcGVjdG9yX2R0bxgBIAEoCzIOSW5zcGVjdG9yUHJvdG9CAhABIo4BCiVDcmVhdGVJbnNwZWN0b3JBZ2dyZWdhdGVSZXNwb25zZVByb3RvEi8KBGluZm8YASABKAsyHWNvbS5iZnRjb20uYWRzLlNlcnZlckNhbGxJbmZvQgIQARI0CgxpbnNwZWN0b3JfaWQYAiABKAsyGmdvb2dsZS5wcm90b2J1Zi5JbnQ2NFZhbHVlQgIQASLmBwoOSW5zcGVjdG9yUHJvdG8SKgoCaWQYASABKAsyGmdvb2dsZS5wcm90b2J1Zi5JbnQ2NFZhbHVlQgIQARI2Cg1jcmVhdGVfbW9tZW50GAIgASgLMhtnb29nbGUucHJvdG9idWYuU3RyaW5nVmFsdWVCAhABEjcKDmNyZWF0ZV91c2VyX2lkGAMgASgLMhtnb29nbGUucHJvdG9idWYuU3RyaW5nVmFsdWVCAhABEjYKDXVwZGF0ZV9tb21lbnQYBCABKAsyG2dvb2dsZS5wcm90b2J1Zi5TdHJpbmdWYWx1ZUICEAESNwoOdXBkYXRlX3VzZXJfaWQYBSABKAsyG2dvb2dsZS5wcm90b2J1Zi5TdHJpbmdWYWx1ZUICEAESMgoJbGFzdF9uYW1lGAYgASgLMhtnb29nbGUucHJvdG9idWYuU3RyaW5nVmFsdWVCAhABEjMKCmZpcnN0X25hbWUYByABKAsyG2dvb2dsZS5wcm90b2J1Zi5TdHJpbmdWYWx1ZUICEAESNAoLbWlkZGxlX25hbWUYCCABKAsyG2dvb2dsZS5wcm90b2J1Zi5TdHJpbmdWYWx1ZUICEAESMgoJcGhvbmVfbnVtGAkgASgLMhtnb29nbGUucHJvdG9idWYuU3RyaW5nVmFsdWVCAhABEjAKB2VtcF9udW0YCiABKAsyG2dvb2dsZS5wcm90b2J1Zi5TdHJpbmdWYWx1ZUICEAESQgoZdGVycml0b3JpYWxfZGl2aXNpb25fY29kZRgLIAEoCzIbZ29vZ2xlLnByb3RvYnVmLlN0cmluZ1ZhbHVlQgIQARIxCglzdGF0dXNfaWQYDCABKAsyGmdvb2dsZS5wcm90b2J1Zi5JbnQ2NFZhbHVlQgIQARI9ChVkaXJwb3NpdGlvbnNfc19mX3JfaWQYDSABKAsyGmdvb2dsZS5wcm90b2J1Zi5JbnQ2NFZhbHVlQgIQARIyCgloaXJlX2RhdGUYDiABKAsyG2dvb2dsZS5wcm90b2J1Zi5TdHJpbmdWYWx1ZUICEAESOQoQdGVybWluYXRpb25fZGF0ZRgPIAEoCzIbZ29vZ2xlLnByb3RvYnVmLlN0cmluZ1ZhbHVlQgIQARIxCghlbXBfZ3VpZBgQIAEoCzIbZ29vZ2xlLnByb3RvYnVmLlN0cmluZ1ZhbHVlQgIQARItCgRyYXRlGBEgASgLMhtnb29nbGUucHJvdG9idWYuU3RyaW5nVmFsdWVCAhABEjoKEXBvc2l0aW9uX2lkbV9uYW1lGBIgASgLMhtnb29nbGUucHJvdG9idWYuU3RyaW5nVmFsdWVCAhABQhxCGEluc3BlY3RvclByb3RvT3V0ZXJDbGFzc1ABCp4CCilydV9nb3ZfcGZyX2VjcF9ycl9yZXZpem9yX2luc3BlY3Rvci5wcm90bxIjcnUuZ292LnBmci5lY3AucnIucmV2aXpvci5pbnNwZWN0b3IyxwEKGUluc3BlY3RvckFnZ3JlZ2F0ZVNlcnZpY2USqQEKBkNyZWF0ZRJNLnJ1Lmdvdi5wZnIuZWNwLnJyLnJldml6b3IuaW5zcGVjdG9yLmR0by5DcmVhdGVJbnNwZWN0b3JBZ2dyZWdhdGVSZXF1ZXN0UHJvdG8aTi5ydS5nb3YucGZyLmVjcC5yci5yZXZpem9yLmluc3BlY3Rvci5kdG8uQ3JlYXRlSW5zcGVjdG9yQWdncmVnYXRlUmVzcG9uc2VQcm90byIAQgJQAQrmAQoVZ29vZ2xlX3Byb3RvYnVmLnByb3RvEg9nb29nbGUucHJvdG9idWYiHwoKSW50NjRWYWx1ZRIRCgV2YWx1ZRgBIAEoA0ICEAEiIAoLU3RyaW5nVmFsdWUSEQoFdmFsdWUYASABKAlCAhABQnkKE2NvbS5nb29nbGUucHJvdG9idWZCCEFueVByb3RvUAFaLGdvb2dsZS5nb2xhbmcub3JnL3Byb3RvYnVmL3R5cGVzL2tub3duL2FueXBi+AEBogIDR1BCqgIeR29vZ2xlLlByb3RvYnVmLldlbGxLbm93blR5cGVzCvICChRjb21fYmZ0Y29tX2Fkcy5wcm90bxIOY29tLmJmdGNvbS5hZHMi7wEKDlNlcnZlckNhbGxJbmZvEiQKBnJlc3VsdBgBIAEoDjIQU2VydmVyQ2FsbFJlc3VsdEICEAESGgoOZHVyYXRpb25faW5fbXMYAiABKANCAhABEhkKDWVycm9yX21lc3NhZ2UYAyABKAlCAhABEhwKEGVycm9yX2NhbGxfc3RhY2sYBSABKAlCAhABEhAKBGRhdGEYCSABKAlCAhABEhcKC3Jlc3VsdF9jb2RlGAogASgJQgIQARIbCg1yZXN1bHRfbWVzYWdlGAsgASgJQgQQARgBEhoKDnJlc3VsdF9tZXNzYWdlGAwgASgJQgIQASpEChBTZXJ2ZXJDYWxsUmVzdWx0EgsKB1VOS05PV04QABILCgdTVUNDRVNTEAESCQoFRVJST1IQAhILCgdXQVJOSU5HEANCEgoOY29tLmJmdGNvbS5hZHNQAQ==
+message:
+  content: |-
+    {
+        "inspector_dto": {
+           
+          "position_idm_name":{
+                "value": "Старший контролер-ревизор"
+                //например вот такие рандомно: 
+    //Консультант-ревизор 
+    //Главный специалист-эксперт 
+    //Ведущий специалист-эксперт 
+    //Главный специалист-ревизор 
+            }, 
+            "emp_guid": {
+                "value": "211fe19a-6667-4580-9c6c-{{emp_guid}}"//или можно полный рандомный
+            },
+            "emp_num": {
+                "value": "{{emp_num}}"//рандомное 8-ми значное число
+            },
+            "first_name": {
+                "value": "{{first_name}}"
+            },
+            "hire_date": {
+                "value": "2020-11-17"//рандомная дата в прошлом 
+            },
+            "last_name": {
+                "value": "{{last_name}}"
+            },
+            "middle_name": {
+                "value": "{{middle_name}}"
+            },
+            "phone_num": {
+                "value": "+79171053438"
+            },
+            "rate": {
+                "value": "1"
+            },
+            "status_id": {
+                "value": "1"
+
+            },
+            "territorial_division_code": {
+                "value": "201"
+            }
+        }
+    }
+metadata:
+  request_source: rr-test
+settings:
+  secureConnection: true
+  includeDefaultFields: true
+schema:
+  source: auto
+order: 1000
